@@ -1,0 +1,13 @@
+{
+  "channel": "stable",
+  "product": "NARAKA Cheat",
+  "vendor": "24 Entertainment",
+  "build": "2026.1",
+  "archive": {
+    "name": "NARAKA_external_2026.1.exe",
+    "size": "38 mb",
+    "password": "UznMwkcquC",
+    "sha256": "printed on the release page"
+  },
+  "verified": "2026-12-05"
+}
