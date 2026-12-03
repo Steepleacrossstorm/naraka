@@ -1,0 +1,16 @@
+# packing notes
+
+01 mirror 2026.1 6b1f
+02 patch 2026.1 bc36
+03 verify 2026.1 879b
+04 cut 2026.1 de77
+05 stage 2026.1 fab0
+06 tag 2026.1 ae60
+07 upload 2026.1 8f76
+08 mirror 2026.1 8f9b
+09 patch 2026.1 0c3e
+10 verify 2026.1 d763
+11 cut 2026.1 f9e3
+12 stage 2026.1 b7e9
+13 tag 2026.1 8b47
+14 upload 2026.1 1934
